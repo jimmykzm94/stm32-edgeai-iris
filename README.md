@@ -30,11 +30,13 @@ This repository has only a main branch to get me started and it lacks structured
 
 To build for the NUCLEO-F446RE, run the following command inside the container:
 
-`make -f tensorflow/lite/micro/tools/make/Makefile 
+```sh
+make -f tensorflow/lite/micro/tools/make/Makefile 
 TARGET=cortex_m_generic 
 TARGET_ARCH=cortex-m4+fp 
 OPTIMIZED_KERNEL_DIR=cmsis_nn
-microlite`
+microlite
+```
 
 After the build completes, the generated files can be copied from the container to the host machine using `docker cp CONTAINER_NAME:DIR HOST_DIR`.
 
