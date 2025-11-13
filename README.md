@@ -31,10 +31,10 @@ This repository has only a main branch to get me started and it lacks structured
 To build for the NUCLEO-F446RE, run the following command inside the container:
 
 ```sh
-make -f tensorflow/lite/micro/tools/make/Makefile 
-TARGET=cortex_m_generic 
-TARGET_ARCH=cortex-m4+fp 
-OPTIMIZED_KERNEL_DIR=cmsis_nn
+make -f tensorflow/lite/micro/tools/make/Makefile \
+TARGET=cortex_m_generic \
+TARGET_ARCH=cortex-m4+fp \
+OPTIMIZED_KERNEL_DIR=cmsis_nn \
 microlite
 ```
 
