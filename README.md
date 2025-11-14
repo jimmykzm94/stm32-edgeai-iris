@@ -46,7 +46,8 @@ Update `platform.ini` to include TFLM library paths.
 
 **Notes:** Please ensure that floating-point support is enabled in PlatformIO Mbed project to use the stdio library for floating-point operations.
 
-WIP. The complete docker setup for TFLM will be done separately.
+The complete docker setup for TFLM is done separately, here:
+https://github.com/jimmykzm94/docker-playground/tree/main/6%20tflite%20build
 
 ## Demo
 Inferencing from console:
