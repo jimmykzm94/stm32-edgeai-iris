@@ -40,7 +40,7 @@ microlite
 
 After the build completes, the generated files can be copied from the container to the host machine using `docker cp CONTAINER_NAME:DIR HOST_DIR`.
 
-eg. `docker cp tflite_build:/app/tflite-micro/tflm_tree lib/tflite_tree`
+eg. `docker cp tflite_build:/app/tflite-micro/tflm_tree lib/tflm_tree`
 
 Update `platform.ini` to include TFLM library paths.
 

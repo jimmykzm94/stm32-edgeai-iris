@@ -8,18 +8,19 @@
 
 #include "iris_model.h"
 
-class TFModel {
+class TFModel
+{
 public:
     TFModel();
     TfLiteStatus init();
-    TfLiteStatus predict(float* input, float* output);
+    TfLiteStatus predict(const float *input, uint8_t *output);
 
 private:
     tflite::MicroMutableOpResolver<5> resolver; // Adjust the number based
-    const tflite::Model* model;
-    tflite::MicroInterpreter* interpreter;
-    TfLiteTensor* input_tensor;
-    TfLiteTensor* output_tensor;
+    const tflite::Model *model;
+    tflite::MicroInterpreter *interpreter;
+    TfLiteTensor *input_tensor;
+    TfLiteTensor *output_tensor;
 
     static const int kTensorArenaSize = 3 * 1024;
     uint8_t tensor_arena[kTensorArenaSize];
